@@ -1,6 +1,6 @@
 Hi, I'm Ramon. I studied Cognitive Science in Osnabrück and live in Berlin.
 
-I build applications with language models and AI agents and test whether they work reliably. Today I write my code with AI agents such as Claude Code.
+I build applications with language models and AI agents and test whether they work reliably.
 
 ## Projects
 
